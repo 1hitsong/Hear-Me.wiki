@@ -1,0 +1,9 @@
+- [ ] Proper UI
+- [ ] Drop & drop folder to add all MP3s
+- [ ] Delete selected files from playlist
+- [ ] Open Playlist files
+- [ ] Export Playlist files
+- [ ] Keyboard shortcuts
+- [ ] Tray controls
+- [ ] Support for more file formats
+- [ ] Open program where last left off
