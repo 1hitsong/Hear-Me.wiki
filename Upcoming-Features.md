@@ -1,6 +1,6 @@
 - [ ] Proper UI
 - [x] Drop & drop folder to add all MP3s
-- [ ] Delete selected files from playlist
+- [x] Delete selected files from playlist
 - [ ] Open Playlist files
 - [ ] Export Playlist files
 - [ ] Keyboard shortcuts
