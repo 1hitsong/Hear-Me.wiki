@@ -1,8 +1,8 @@
 - [ ] Proper UI
 - [x] Drop & drop folder to add all MP3s
 - [x] Delete selected files from playlist
-- [ ] Open Playlist files
-- [ ] Export Playlist files
+- [x] Open Playlist files
+- [x] Export Playlist files
 - [ ] Keyboard shortcuts
 - [ ] Media key support
 - [ ] Tray controls
