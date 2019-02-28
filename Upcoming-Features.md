@@ -8,3 +8,4 @@
 - [ ] Tray controls
 - [ ] Support for more file formats
 - [ ] Open program where last left off
+- [ ] Album art fall back to images in folder
