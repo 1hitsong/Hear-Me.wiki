@@ -3,7 +3,7 @@
 - [x] Open Playlist files
 - [x] Export Playlist files
 - [x] Media key support
-- [ ] Album art fall back to images in folder
+- [x] Album art fall back to images in folder
 - [ ] Keyboard shortcuts
 - [ ] Proper UI
 - [ ] Tray controls
