@@ -1,11 +1,11 @@
-- [ ] Proper UI
 - [x] Drop & drop folder to add all MP3s
 - [x] Delete selected files from playlist
 - [x] Open Playlist files
 - [x] Export Playlist files
+- [x] Media key support
+- [ ] Album art fall back to images in folder
 - [ ] Keyboard shortcuts
-- [ ] Media key support
+- [ ] Proper UI
 - [ ] Tray controls
 - [ ] Support for more file formats
 - [ ] Open program where last left off
-- [ ] Album art fall back to images in folder
