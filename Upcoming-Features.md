@@ -4,8 +4,8 @@
 - [x] Export Playlist files
 - [x] Media key support
 - [x] Album art fall back to images in folder
+- [x] Proper UI
 - [ ] Keyboard shortcuts
-- [ ] Proper UI
 - [ ] Tray controls
 - [ ] Support for more file formats
 - [ ] Open program where last left off
